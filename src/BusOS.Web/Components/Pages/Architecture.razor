@@ -1,0 +1,33 @@
+@page "/architecture"
+
+<PageTitle>BusOS Architecture</PageTitle>
+
+<div class="page-heading">
+    <div>
+        <span class="hero-kicker">System blueprint</span>
+        <h1>Layered for scale and isolation.</h1>
+    </div>
+</div>
+
+<section class="architecture-grid" aria-label="BusOS project architecture">
+    <article class="architecture-card">
+        <span class="card-index">01</span>
+        <h2>Experience</h2>
+        <p>Passenger and driver MAUI applications, operator CRM, and super admin Blazor applications.</p>
+    </article>
+    <article class="architecture-card">
+        <span class="card-index">02</span>
+        <h2>Services</h2>
+        <p>ASP.NET Core API with Identity, tenant-aware authorization, SignalR, caching, and background jobs.</p>
+    </article>
+    <article class="architecture-card">
+        <span class="card-index">03</span>
+        <h2>Data</h2>
+        <p>EF Core over PostgreSQL with PostGIS, audited persistence, migrations, and Redis cache.</p>
+    </article>
+    <article class="architecture-card">
+        <span class="card-index">04</span>
+        <h2>Operations</h2>
+        <p>Dockerized deployment, Serilog observability, OpenAPI contracts, and xUnit verification.</p>
+    </article>
+</section>

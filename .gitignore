@@ -1,0 +1,12 @@
+**/.vs/
+**/.vscode/
+**/bin/
+**/obj/
+**/*.user
+**/*.suo
+**/*.cache
+*.dll
+*.exe
+.env
+.env.*
+secrets.json
